@@ -1,4 +1,4 @@
-﻿# Raspberry Pi WiFi Fallback AP Service
+# Raspberry Pi WiFi Fallback AP Service
 
 Service này chạy liên tục trên Raspberry Pi:
 
