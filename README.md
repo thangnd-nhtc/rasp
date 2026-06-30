@@ -67,3 +67,9 @@ sudo systemctl restart wifi-fallback-ap.service
 ```
 
 > Lưu ý: mật khẩu hotspot WPA cần tối thiểu 8 ký tự.
+
+sudo mkdir -p /opt/wifi-fallback
+sudo cp wifi_fallback_ap_service.py /opt/wifi-fallback/
+sudo cp wifi-fallback-ap.service /etc/systemd/system/
+sudo chmod +x /opt/wifi-fallback/wifi_fallback_ap_service.py
+
