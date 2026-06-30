@@ -1,0 +1,17 @@
+﻿[Unit]
+Description=Raspberry Pi WiFi fallback AP setup portal
+After=NetworkManager.service network-online.target
+Wants=NetworkManager.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/wifi-fallback/wifi_fallback_ap_service.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+# Đổi SSID/mật khẩu AP tại đây nếu muốn:
+# Environment=FALLBACK_AP_SSID=Pi-Setup
+# Environment=FALLBACK_AP_PASSWORD=12345678
+
+[Install]
+WantedBy=multi-user.target
